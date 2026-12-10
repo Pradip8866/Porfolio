@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <circle cx="925" cy="290" r="220" fill="#2453ff"/>
+  <circle cx="925" cy="290" r="122" fill="#080b12"/>
+  <path d="M780 540c0-160 65-290 145-290s145 130 145 290H780Z" fill="#ffffff"/>
+  <text x="85" y="250" fill="#080b12" font-family="Arial,sans-serif" font-size="28" letter-spacing="5">INDEPENDENT PRACTICE</text>
+  <text x="80" y="395" fill="#080b12" font-family="Georgia,serif" font-size="116" font-style="italic">Make it matter.</text>
+</svg>

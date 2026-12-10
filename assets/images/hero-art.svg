@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 800" role="img" aria-labelledby="title desc">
+  <title id="title">Abstract form study</title>
+  <desc id="desc">Layered cobalt, coral, and cream geometric shapes in a warm studio palette.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f0d7b4"/>
+      <stop offset="1" stop-color="#d89e7d"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#5268db"/>
+      <stop offset="1" stop-color="#293c9a"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="15"/>
+      <feOffset dx="8" dy="15"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h760v800H0z"/>
+  <path fill="#f3e5cd" opacity=".55" d="M0 540 760 100v700H0z"/>
+  <circle cx="542" cy="210" r="151" fill="#ce6648" opacity=".9"/>
+  <g filter="url(#shadow)">
+    <path fill="url(#blue)" d="M122 663c0-205 116-367 260-367s260 162 260 367H122Z"/>
+    <ellipse cx="382" cy="369" fill="#e9b88c" rx="123" ry="81"/>
+    <path fill="#bd4d35" d="M259 372c30-119 123-198 202-165 78 33 97 169 39 280-59 110-186 171-250 111-53-49-33-157 9-226Z"/>
+    <path fill="#f1d9b6" d="M325 387c26-64 75-105 111-91 35 14 39 81 9 145-30 65-82 105-116 90-35-16-33-81-4-144Z"/>
+  </g>
+  <path d="M98 117h564M98 137h280" stroke="#262f58" stroke-opacity=".27" stroke-width="2"/>
+  <circle cx="98" cy="117" r="4" fill="#262f58"/>
+  <path d="M87 702c138-26 280-26 427 0" fill="none" stroke="#263b93" stroke-opacity=".45" stroke-width="2"/>
+  <text x="66" y="748" fill="#29345c" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">FORM / COLOUR / FEELING</text>
+</svg>

@@ -7,7 +7,7 @@
   .hero { min-height: 640px; }
   .hero-profile-panel { width: clamp(320px, 35%, 380px); padding-right: 24px; padding-left: 24px; }
   .hero-copy { width: min(45%, 600px); }
-  .hero-statement { font-size: clamp(75px, 8.75vw, 100px); }
+  .hero-statement { font-size: clamp(56.25px, 6.5625vw, 75px); }
   .intro-grid { gap: 5vw; }
   .project-grid { grid-template-columns: 1fr 1fr; column-gap: 5%; }
   .project-card:nth-child(4n + 1), .project-card:nth-child(4n), .project-card:nth-child(4n + 2), .project-card:nth-child(4n + 3) { grid-column: auto; }
@@ -40,14 +40,14 @@
   .hero::after { right: 8%; bottom: 29%; width: 90%; }
   .hero-code-label { top: 79px; left: 20px; }
   .hero-copy { position: relative; inset: auto; width: auto; max-width: 100%; padding: 5px 0 25px; transform: none; }
-  .hero-statement { font-size: clamp(65px, 17.5vw, 95px); }
+  .hero-statement { font-size: clamp(48.75px, 13.125vw, 71.25px); }
   .hero-summary { max-width: 360px; font-size: 13px; }
   .hero-proof { margin-top: 18px; }
   .hero-profile-panel { position: relative; inset: auto; width: 100%; min-height: 390px; padding: 28px 22px 18px; border-radius: 13px; }
   .hero-panel-copy { margin-top: 0; }
   .hero-panel-copy h3 { font-size: clamp(37px, 10vw, 47px); }
   .panel-intro { font-size: 19px; }
-  .hero-resume-card { margin-top: 35px; }
+  .hero-resume-card { margin-top: 30px; }
   .hero-meta { position: relative; bottom: auto; left: auto; flex-wrap: wrap; gap: 7px 14px; margin-top: 17px; font-size: 7px; }
   .hero-meta span:nth-child(2) { display: none; }
   .workflow-stage { padding: 70px var(--gutter) 74px; }
@@ -358,11 +358,11 @@
   border-bottom: 1px solid rgb(255 255 255 / 16%);
   color: #ffffff;
   font-family: var(--display);
-  font-size: clamp(35px, 6vw, 74px);
+  font-size: clamp(26.25px, 4.5vw, 55.5px);
   font-weight: 500;
   letter-spacing: -.075em;
 }
-.primary-nav a span { color: #8eabff; font-family: var(--mono); font-size: 10px; letter-spacing: .05em; }
+.primary-nav a span { color: #8eabff; font-family: var(--mono); font-size: 7.5px; letter-spacing: .05em; }
 
 .project-card { grid-template-columns: minmax(0, .54fr) minmax(0, 1.46fr); }
 .project-info { gap: 0; padding: clamp(28px, 4vw, 60px); }
@@ -447,10 +447,9 @@
   .achievements { padding-top: 77px; padding-bottom: 83px; }
   .achievements-heading { align-items: start; flex-direction: column; gap: 20px; padding: 42px 0 35px; }
   .achievements-heading > p { max-width: 340px; margin: 0; }
-  .achievement-card { min-height: 215px; padding: 23px 15px; }
-  .achievement-card:first-child, .achievement-card:nth-child(3) { padding-left: 0; }
-  .achievement-card:nth-child(2) { border-right: 0; }
-  .achievement-card:nth-child(n + 3) { border-top: 1px solid #343b4d; }
+  .achievement-grid { grid-template-columns: 1fr; }
+  .achievement-card { min-height: 0; padding: 23px 0; border-top: 1px solid #343b4d; border-right: 0; }
+  .achievement-card:first-child { padding-left: 0; border-top: 0; }
   .achievement-card:last-child { padding-right: 0; }
   .achievement-number { font-size: clamp(48px, 12vw, 68px); }
   .achievement-card h3 { margin-top: 15px; font-size: 13px; }

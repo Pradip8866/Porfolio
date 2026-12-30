@@ -127,6 +127,9 @@ img { display: block; max-width: 100%; }
 .visual-index { position: absolute; top: 20px; left: 20px; z-index: 2; font-size: 8px; }
 .visual-index { padding: 7px 10px; border: 1px solid rgb(255 255 255 / 45%); border-radius: 99px; background: rgb(18 25 22 / 23%); color: white; backdrop-filter: blur(8px); }
 .visual-arrow { position: absolute; z-index: 2; right: 17px; bottom: 16px; display: grid; width: 36px; height: 36px; place-items: center; border-radius: 50%; background: var(--paper); color: var(--ink); font-size: 17px; opacity: 0; transform: translate(-5px, 5px); transition: opacity .25s ease, transform .25s ease; }
+.project-view-cursor { position: absolute; z-index: 4; top: 50%; left: 50%; display: grid; width: 76px; height: 76px; place-items: center; border: 1px solid rgb(255 255 255 / 55%); border-radius: 50%; background: #2453ff; color: #ffffff; font-family: var(--mono); font-size: 10px; font-weight: 700; letter-spacing: .08em; opacity: 0; pointer-events: none; transform: translate(-50%, -50%) scale(.75); transition: opacity .2s ease, transform .2s ease; }
+.project-visual.is-pointer-active .project-view-cursor, .project-visual:focus-visible .project-view-cursor { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+.project-visual.is-pointer-active .visual-arrow { opacity: 0; }
 .project-visual:hover .visual-arrow, .project-visual:focus-visible .visual-arrow { opacity: 1; transform: translate(0); }
 .project-visual:hover::after { opacity: .8; }
 .project-info { display: flex; justify-content: space-between; gap: 10px; padding-top: 16px; }

@@ -28,6 +28,26 @@
 
   if (year) year.textContent = String(new Date().getFullYear());
 
+  if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    document.querySelectorAll(".project-visual").forEach((projectLink) => {
+      const viewCursor = document.createElement("span");
+      viewCursor.className = "project-view-cursor";
+      viewCursor.setAttribute("aria-hidden", "true");
+      viewCursor.textContent = "VIEW ↗";
+      projectLink.append(viewCursor);
+
+      projectLink.addEventListener("pointermove", (event) => {
+        const bounds = projectLink.getBoundingClientRect();
+        viewCursor.style.left = `${event.clientX - bounds.left}px`;
+        viewCursor.style.top = `${event.clientY - bounds.top}px`;
+        projectLink.classList.add("is-pointer-active");
+      });
+      projectLink.addEventListener("pointerleave", () => {
+        projectLink.classList.remove("is-pointer-active");
+      });
+    });
+  }
+
   if (deliveryViewport) {
     const deliverySteps = [...deliveryViewport.querySelectorAll(".delivery-step")];
     const deliveryCount = document.querySelector(".delivery-count");
